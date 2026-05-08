@@ -1,0 +1,47 @@
+{
+  "env": {
+    "device": "cuda",
+    "gpu_name": "NVIDIA L4",
+    "dtype": "bfloat16",
+    "torch_version": "2.11.0+cu128",
+    "model_id": "Qwen/Qwen3.5-2B",
+    "image_path": "/home/ubuntu/L4/Qwen3.5-2B/test_image.jpg",
+    "max_new_tokens": 128,
+    "warmup_iters": 1,
+    "bench_iters": 3,
+    "load_time_s": 2.7903547039895784,
+    "peak_vram_mib": 4418.638671875
+  },
+  "results": [
+    {
+      "image_size": "512x512",
+      "iters": 3,
+      "prompt_tokens": 276,
+      "generated_tokens_mean": 128,
+      "ttft_ms_mean": 164.65215067243358,
+      "ttft_ms_min": 161.5109850099543,
+      "ttft_ms_max": 167.66901600931305,
+      "ttft_ms_stdev": 3.080896683674085,
+      "decode_throughput_tps_mean": 32.012610408619224,
+      "decode_throughput_tps_min": 31.801384263782214,
+      "decode_throughput_tps_max": 32.164878720292705,
+      "end_to_end_throughput_tps_mean": 30.746595139021814,
+      "sample_output": "This is a cozy, high-angle photograph capturing two tabby cats lounging on a bright pink couch or sofa. The scene is relaxed and domestic, with the cats appearing to be asleep or resting peacefully.\n\n"
+    },
+    {
+      "image_size": "1024x1024",
+      "iters": 3,
+      "prompt_tokens": 1044,
+      "generated_tokens_mean": 128,
+      "ttft_ms_mean": 303.30709633320413,
+      "ttft_ms_min": 299.44071399222594,
+      "ttft_ms_max": 305.7034259982174,
+      "ttft_ms_stdev": 3.380263535596186,
+      "decode_throughput_tps_mean": 32.14123305970486,
+      "decode_throughput_tps_min": 31.828622751406602,
+      "decode_throughput_tps_max": 32.436931845814996,
+      "end_to_end_throughput_tps_mean": 29.86649863695371,
+      "sample_output": "This is a cozy, high-angle photograph capturing two tabby cats lounging side by side on a vibrant pink couch or sofa. The scene exudes relaxation and comfort.\n\n**The Cats:**\n- **Left Cat:** This cat i"
+    }
+  ]
+}

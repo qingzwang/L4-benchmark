@@ -1,0 +1,617 @@
+GPU:      NVIDIA L4
+VRAM:     22.0 GiB
+torch:    2.11.0+cu128
+sizes:    ['n', 's', 'm', 'l', 'x']
+imgsz:    [640, 1024]
+dtypes:   ['bf16', 'fp32']
+batches:  [1, 2, 4, 8, 16, 32]
+warmup/iters: 5/20
+
+--- [1/120] yolo26n imgsz=640 bf16 bs=1 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=7.62 ms (min 7.48, max 7.93) | per-img=7.62 ms | fps=131.2 | peak VRAM=88 MiB
+
+--- [2/120] yolo26n imgsz=640 bf16 bs=2 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=7.77 ms (min 7.67, max 8.15) | per-img=3.88 ms | fps=257.5 | peak VRAM=86 MiB
+
+--- [3/120] yolo26n imgsz=640 bf16 bs=4 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=7.86 ms (min 7.73, max 8.16) | per-img=1.97 ms | fps=508.9 | peak VRAM=110 MiB
+
+--- [4/120] yolo26n imgsz=640 bf16 bs=8 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=7.90 ms (min 7.78, max 8.02) | per-img=0.99 ms | fps=1012.5 | peak VRAM=169 MiB
+
+--- [5/120] yolo26n imgsz=640 bf16 bs=16 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=15.96 ms (min 15.76, max 16.27) | per-img=1.00 ms | fps=1002.4 | peak VRAM=284 MiB
+
+--- [6/120] yolo26n imgsz=640 bf16 bs=32 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=34.96 ms (min 34.61, max 35.97) | per-img=1.09 ms | fps=915.3 | peak VRAM=515 MiB
+
+--- [7/120] yolo26n imgsz=640 fp32 bs=1 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=7.29 ms (min 7.25, max 7.57) | per-img=7.29 ms | fps=137.1 | peak VRAM=84 MiB
+
+--- [8/120] yolo26n imgsz=640 fp32 bs=2 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=7.50 ms (min 7.37, max 7.90) | per-img=3.75 ms | fps=266.6 | peak VRAM=119 MiB
+
+--- [9/120] yolo26n imgsz=640 fp32 bs=4 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=7.66 ms (min 7.52, max 8.03) | per-img=1.91 ms | fps=522.3 | peak VRAM=178 MiB
+
+--- [10/120] yolo26n imgsz=640 fp32 bs=8 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=11.44 ms (min 11.02, max 11.57) | per-img=1.43 ms | fps=699.4 | peak VRAM=293 MiB
+
+--- [11/120] yolo26n imgsz=640 fp32 bs=16 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=27.12 ms (min 26.94, max 27.30) | per-img=1.69 ms | fps=590.0 | peak VRAM=524 MiB
+
+--- [12/120] yolo26n imgsz=640 fp32 bs=32 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=64.17 ms (min 63.16, max 65.62) | per-img=2.01 ms | fps=498.7 | peak VRAM=985 MiB
+
+--- [13/120] yolo26n imgsz=1024 bf16 bs=1 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=7.75 ms (min 7.70, max 7.89) | per-img=7.75 ms | fps=129.0 | peak VRAM=118 MiB
+
+--- [14/120] yolo26n imgsz=1024 bf16 bs=2 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=7.84 ms (min 7.78, max 7.92) | per-img=3.92 ms | fps=255.0 | peak VRAM=138 MiB
+
+--- [15/120] yolo26n imgsz=1024 bf16 bs=4 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=9.90 ms (min 9.10, max 10.11) | per-img=2.48 ms | fps=403.9 | peak VRAM=200 MiB
+
+--- [16/120] yolo26n imgsz=1024 bf16 bs=8 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=21.84 ms (min 21.56, max 22.08) | per-img=2.73 ms | fps=366.4 | peak VRAM=347 MiB
+
+--- [17/120] yolo26n imgsz=1024 bf16 bs=16 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=49.65 ms (min 48.76, max 50.77) | per-img=3.10 ms | fps=322.3 | peak VRAM=643 MiB
+
+--- [18/120] yolo26n imgsz=1024 bf16 bs=32 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=107.43 ms (min 105.92, max 109.63) | per-img=3.36 ms | fps=297.9 | peak VRAM=1234 MiB
+
+--- [19/120] yolo26n imgsz=1024 fp32 bs=1 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=7.33 ms (min 7.25, max 7.54) | per-img=7.33 ms | fps=136.4 | peak VRAM=131 MiB
+
+--- [20/120] yolo26n imgsz=1024 fp32 bs=2 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=7.48 ms (min 7.38, max 7.84) | per-img=3.74 ms | fps=267.5 | peak VRAM=210 MiB
+
+--- [21/120] yolo26n imgsz=1024 fp32 bs=4 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=16.68 ms (min 16.54, max 16.82) | per-img=4.17 ms | fps=239.8 | peak VRAM=356 MiB
+
+--- [22/120] yolo26n imgsz=1024 fp32 bs=8 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=40.20 ms (min 39.61, max 41.32) | per-img=5.02 ms | fps=199.0 | peak VRAM=652 MiB
+
+--- [23/120] yolo26n imgsz=1024 fp32 bs=16 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=87.81 ms (min 86.91, max 89.29) | per-img=5.49 ms | fps=182.2 | peak VRAM=1243 MiB
+
+--- [24/120] yolo26n imgsz=1024 fp32 bs=32 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | batch=191.89 ms (min 190.70, max 193.67) | per-img=6.00 ms | fps=166.8 | peak VRAM=2425 MiB
+
+--- [25/120] yolo26s imgsz=640 bf16 bs=1 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=7.74 ms (min 7.69, max 7.92) | per-img=7.74 ms | fps=129.1 | peak VRAM=124 MiB
+
+--- [26/120] yolo26s imgsz=640 bf16 bs=2 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=7.93 ms (min 7.81, max 8.62) | per-img=3.97 ms | fps=252.2 | peak VRAM=158 MiB
+
+--- [27/120] yolo26s imgsz=640 bf16 bs=4 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=7.83 ms (min 7.74, max 7.94) | per-img=1.96 ms | fps=510.5 | peak VRAM=210 MiB
+
+--- [28/120] yolo26s imgsz=640 bf16 bs=8 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=16.20 ms (min 15.92, max 16.44) | per-img=2.02 ms | fps=493.9 | peak VRAM=308 MiB
+
+--- [29/120] yolo26s imgsz=640 bf16 bs=16 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=34.33 ms (min 34.05, max 35.34) | per-img=2.15 ms | fps=466.0 | peak VRAM=510 MiB
+
+--- [30/120] yolo26s imgsz=640 bf16 bs=32 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=77.01 ms (min 75.92, max 78.59) | per-img=2.41 ms | fps=415.5 | peak VRAM=914 MiB
+
+--- [31/120] yolo26s imgsz=640 fp32 bs=1 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=7.65 ms (min 7.61, max 7.78) | per-img=7.65 ms | fps=130.7 | peak VRAM=178 MiB
+
+--- [32/120] yolo26s imgsz=640 fp32 bs=2 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=7.66 ms (min 7.57, max 7.88) | per-img=3.83 ms | fps=261.2 | peak VRAM=247 MiB
+
+--- [33/120] yolo26s imgsz=640 fp32 bs=4 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=12.79 ms (min 12.24, max 13.02) | per-img=3.20 ms | fps=312.9 | peak VRAM=347 MiB
+
+--- [34/120] yolo26s imgsz=640 fp32 bs=8 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=28.37 ms (min 28.07, max 28.62) | per-img=3.55 ms | fps=282.0 | peak VRAM=548 MiB
+
+--- [35/120] yolo26s imgsz=640 fp32 bs=16 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=63.67 ms (min 62.81, max 64.99) | per-img=3.98 ms | fps=251.3 | peak VRAM=951 MiB
+
+--- [36/120] yolo26s imgsz=640 fp32 bs=32 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=141.15 ms (min 139.64, max 143.20) | per-img=4.41 ms | fps=226.7 | peak VRAM=1754 MiB
+
+--- [37/120] yolo26s imgsz=1024 bf16 bs=1 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=7.68 ms (min 7.56, max 8.03) | per-img=7.68 ms | fps=130.2 | peak VRAM=190 MiB
+
+--- [38/120] yolo26s imgsz=1024 bf16 bs=2 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=10.40 ms (min 9.64, max 10.67) | per-img=5.20 ms | fps=192.3 | peak VRAM=236 MiB
+
+--- [39/120] yolo26s imgsz=1024 bf16 bs=4 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=21.95 ms (min 21.63, max 22.23) | per-img=5.49 ms | fps=182.3 | peak VRAM=366 MiB
+
+--- [40/120] yolo26s imgsz=1024 bf16 bs=8 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=48.26 ms (min 47.33, max 49.54) | per-img=6.03 ms | fps=165.8 | peak VRAM=625 MiB
+
+--- [41/120] yolo26s imgsz=1024 bf16 bs=16 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=105.06 ms (min 103.90, max 106.80) | per-img=6.57 ms | fps=152.3 | peak VRAM=1139 MiB
+
+--- [42/120] yolo26s imgsz=1024 bf16 bs=32 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=223.32 ms (min 221.54, max 225.35) | per-img=6.98 ms | fps=143.3 | peak VRAM=2169 MiB
+
+--- [43/120] yolo26s imgsz=1024 fp32 bs=1 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=7.80 ms (min 7.44, max 8.00) | per-img=7.80 ms | fps=128.2 | peak VRAM=256 MiB
+
+--- [44/120] yolo26s imgsz=1024 fp32 bs=2 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=18.06 ms (min 17.88, max 18.24) | per-img=9.03 ms | fps=110.7 | peak VRAM=403 MiB
+
+--- [45/120] yolo26s imgsz=1024 fp32 bs=4 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=39.86 ms (min 39.41, max 41.05) | per-img=9.97 ms | fps=100.3 | peak VRAM=660 MiB
+
+--- [46/120] yolo26s imgsz=1024 fp32 bs=8 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=89.31 ms (min 88.12, max 91.54) | per-img=11.16 ms | fps=89.6 | peak VRAM=1175 MiB
+
+--- [47/120] yolo26s imgsz=1024 fp32 bs=16 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=191.09 ms (min 189.22, max 193.56) | per-img=11.94 ms | fps=83.7 | peak VRAM=2207 MiB
+
+--- [48/120] yolo26s imgsz=1024 fp32 bs=32 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | batch=413.16 ms (min 410.51, max 416.43) | per-img=12.91 ms | fps=77.5 | peak VRAM=4268 MiB
+
+--- [49/120] yolo26m imgsz=640 bf16 bs=1 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=8.25 ms (min 8.12, max 8.86) | per-img=8.25 ms | fps=121.2 | peak VRAM=237 MiB
+
+--- [50/120] yolo26m imgsz=640 bf16 bs=2 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=8.46 ms (min 8.29, max 8.58) | per-img=4.23 ms | fps=236.3 | peak VRAM=285 MiB
+
+--- [51/120] yolo26m imgsz=640 bf16 bs=4 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=17.17 ms (min 16.86, max 17.40) | per-img=4.29 ms | fps=233.0 | peak VRAM=379 MiB
+
+--- [52/120] yolo26m imgsz=640 bf16 bs=8 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=35.99 ms (min 35.54, max 37.74) | per-img=4.50 ms | fps=222.3 | peak VRAM=560 MiB
+
+--- [53/120] yolo26m imgsz=640 bf16 bs=16 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=78.40 ms (min 77.39, max 80.85) | per-img=4.90 ms | fps=204.1 | peak VRAM=931 MiB
+
+--- [54/120] yolo26m imgsz=640 bf16 bs=32 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=172.28 ms (min 170.50, max 175.83) | per-img=5.38 ms | fps=185.7 | peak VRAM=1670 MiB
+
+--- [55/120] yolo26m imgsz=640 fp32 bs=1 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=8.29 ms (min 8.19, max 8.90) | per-img=8.29 ms | fps=120.6 | peak VRAM=322 MiB
+
+--- [56/120] yolo26m imgsz=640 fp32 bs=2 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=15.04 ms (min 14.81, max 15.35) | per-img=7.52 ms | fps=133.0 | peak VRAM=454 MiB
+
+--- [57/120] yolo26m imgsz=640 fp32 bs=4 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=31.15 ms (min 30.91, max 31.49) | per-img=7.79 ms | fps=128.4 | peak VRAM=642 MiB
+
+--- [58/120] yolo26m imgsz=640 fp32 bs=8 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=69.94 ms (min 68.72, max 72.87) | per-img=8.74 ms | fps=114.4 | peak VRAM=1010 MiB
+
+--- [59/120] yolo26m imgsz=640 fp32 bs=16 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=153.21 ms (min 151.50, max 156.49) | per-img=9.58 ms | fps=104.4 | peak VRAM=1754 MiB
+
+--- [60/120] yolo26m imgsz=640 fp32 bs=32 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=326.98 ms (min 324.62, max 328.40) | per-img=10.22 ms | fps=97.9 | peak VRAM=3234 MiB
+
+--- [61/120] yolo26m imgsz=1024 bf16 bs=1 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=10.32 ms (min 9.62, max 10.49) | per-img=10.32 ms | fps=96.9 | peak VRAM=351 MiB
+
+--- [62/120] yolo26m imgsz=1024 bf16 bs=2 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=23.20 ms (min 22.79, max 23.71) | per-img=11.60 ms | fps=86.2 | peak VRAM=428 MiB
+
+--- [63/120] yolo26m imgsz=1024 bf16 bs=4 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=49.39 ms (min 48.51, max 50.95) | per-img=12.35 ms | fps=81.0 | peak VRAM=663 MiB
+
+--- [64/120] yolo26m imgsz=1024 bf16 bs=8 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=107.45 ms (min 105.50, max 110.48) | per-img=13.43 ms | fps=74.4 | peak VRAM=1137 MiB
+
+--- [65/120] yolo26m imgsz=1024 bf16 bs=16 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=233.46 ms (min 230.81, max 237.87) | per-img=14.59 ms | fps=68.5 | peak VRAM=2085 MiB
+
+--- [66/120] yolo26m imgsz=1024 bf16 bs=32 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=489.36 ms (min 487.97, max 490.57) | per-img=15.29 ms | fps=65.4 | peak VRAM=3980 MiB
+
+--- [67/120] yolo26m imgsz=1024 fp32 bs=1 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=19.83 ms (min 19.61, max 20.03) | per-img=19.83 ms | fps=50.4 | peak VRAM=468 MiB
+
+--- [68/120] yolo26m imgsz=1024 fp32 bs=2 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=42.81 ms (min 41.88, max 44.84) | per-img=21.41 ms | fps=46.7 | peak VRAM=746 MiB
+
+--- [69/120] yolo26m imgsz=1024 fp32 bs=4 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=95.26 ms (min 93.74, max 97.06) | per-img=23.81 ms | fps=42.0 | peak VRAM=1220 MiB
+
+--- [70/120] yolo26m imgsz=1024 fp32 bs=8 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=205.84 ms (min 203.56, max 209.88) | per-img=25.73 ms | fps=38.9 | peak VRAM=2167 MiB
+
+--- [71/120] yolo26m imgsz=1024 fp32 bs=16 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=433.77 ms (min 429.60, max 437.80) | per-img=27.11 ms | fps=36.9 | peak VRAM=4060 MiB
+
+--- [72/120] yolo26m imgsz=1024 fp32 bs=32 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | batch=898.00 ms (min 894.50, max 901.73) | per-img=28.06 ms | fps=35.6 | peak VRAM=7852 MiB
+
+--- [73/120] yolo26l imgsz=640 bf16 bs=1 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=11.85 ms (min 11.71, max 12.19) | per-img=11.85 ms | fps=84.4 | peak VRAM=310 MiB
+
+--- [74/120] yolo26l imgsz=640 bf16 bs=2 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=11.96 ms (min 11.82, max 12.27) | per-img=5.98 ms | fps=167.3 | peak VRAM=328 MiB
+
+--- [75/120] yolo26l imgsz=640 bf16 bs=4 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=22.02 ms (min 21.53, max 22.44) | per-img=5.50 ms | fps=181.7 | peak VRAM=433 MiB
+
+--- [76/120] yolo26l imgsz=640 bf16 bs=8 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=45.95 ms (min 45.03, max 47.90) | per-img=5.74 ms | fps=174.1 | peak VRAM=643 MiB
+
+--- [77/120] yolo26l imgsz=640 bf16 bs=16 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=100.10 ms (min 98.10, max 103.37) | per-img=6.26 ms | fps=159.8 | peak VRAM=1064 MiB
+
+--- [78/120] yolo26l imgsz=640 bf16 bs=32 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=222.41 ms (min 219.55, max 228.91) | per-img=6.95 ms | fps=143.9 | peak VRAM=1904 MiB
+
+--- [79/120] yolo26l imgsz=640 fp32 bs=1 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=11.70 ms (min 11.54, max 12.20) | per-img=11.70 ms | fps=85.5 | peak VRAM=377 MiB
+
+--- [80/120] yolo26l imgsz=640 fp32 bs=2 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=19.49 ms (min 19.23, max 19.91) | per-img=9.74 ms | fps=102.6 | peak VRAM=531 MiB
+
+--- [81/120] yolo26l imgsz=640 fp32 bs=4 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=39.39 ms (min 38.66, max 41.23) | per-img=9.85 ms | fps=101.6 | peak VRAM=742 MiB
+
+--- [82/120] yolo26l imgsz=640 fp32 bs=8 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=88.42 ms (min 86.46, max 91.55) | per-img=11.05 ms | fps=90.5 | peak VRAM=1162 MiB
+
+--- [83/120] yolo26l imgsz=640 fp32 bs=16 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=196.31 ms (min 193.44, max 201.57) | per-img=12.27 ms | fps=81.5 | peak VRAM=2001 MiB
+
+--- [84/120] yolo26l imgsz=640 fp32 bs=32 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=428.07 ms (min 424.34, max 434.78) | per-img=13.38 ms | fps=74.8 | peak VRAM=3682 MiB
+
+--- [85/120] yolo26l imgsz=1024 bf16 bs=1 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=13.47 ms (min 13.01, max 13.63) | per-img=13.47 ms | fps=74.2 | peak VRAM=406 MiB
+
+--- [86/120] yolo26l imgsz=1024 bf16 bs=2 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=29.79 ms (min 29.19, max 30.16) | per-img=14.90 ms | fps=67.1 | peak VRAM=492 MiB
+
+--- [87/120] yolo26l imgsz=1024 bf16 bs=4 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=63.09 ms (min 61.80, max 66.11) | per-img=15.77 ms | fps=63.4 | peak VRAM=763 MiB
+
+--- [88/120] yolo26l imgsz=1024 bf16 bs=8 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=138.90 ms (min 136.07, max 144.81) | per-img=17.36 ms | fps=57.6 | peak VRAM=1300 MiB
+
+--- [89/120] yolo26l imgsz=1024 bf16 bs=16 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=306.95 ms (min 302.72, max 314.33) | per-img=19.18 ms | fps=52.1 | peak VRAM=2374 MiB
+
+--- [90/120] yolo26l imgsz=1024 bf16 bs=32 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=659.19 ms (min 649.14, max 663.16) | per-img=20.60 ms | fps=48.5 | peak VRAM=4525 MiB
+
+--- [91/120] yolo26l imgsz=1024 fp32 bs=1 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=25.61 ms (min 25.13, max 26.09) | per-img=25.61 ms | fps=39.0 | peak VRAM=541 MiB
+
+--- [92/120] yolo26l imgsz=1024 fp32 bs=2 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=54.63 ms (min 53.20, max 57.53) | per-img=27.31 ms | fps=36.6 | peak VRAM=856 MiB
+
+--- [93/120] yolo26l imgsz=1024 fp32 bs=4 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=121.84 ms (min 119.12, max 127.06) | per-img=30.46 ms | fps=32.8 | peak VRAM=1396 MiB
+
+--- [94/120] yolo26l imgsz=1024 fp32 bs=8 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=268.95 ms (min 262.84, max 275.33) | per-img=33.62 ms | fps=29.7 | peak VRAM=2471 MiB
+
+--- [95/120] yolo26l imgsz=1024 fp32 bs=16 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=586.12 ms (min 575.92, max 594.86) | per-img=36.63 ms | fps=27.3 | peak VRAM=4621 MiB
+
+--- [96/120] yolo26l imgsz=1024 fp32 bs=32 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | batch=1211.20 ms (min 1204.43, max 1218.17) | per-img=37.85 ms | fps=26.4 | peak VRAM=8924 MiB
+
+--- [97/120] yolo26x imgsz=640 bf16 bs=1 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=11.89 ms (min 11.57, max 12.02) | per-img=11.89 ms | fps=84.1 | peak VRAM=526 MiB
+
+--- [98/120] yolo26x imgsz=640 bf16 bs=2 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=20.03 ms (min 19.87, max 20.17) | per-img=10.01 ms | fps=99.9 | peak VRAM=617 MiB
+
+--- [99/120] yolo26x imgsz=640 bf16 bs=4 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=40.17 ms (min 39.06, max 42.03) | per-img=10.04 ms | fps=99.6 | peak VRAM=771 MiB
+
+--- [100/120] yolo26x imgsz=640 bf16 bs=8 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=85.01 ms (min 82.53, max 90.23) | per-img=10.63 ms | fps=94.1 | peak VRAM=1079 MiB
+
+--- [101/120] yolo26x imgsz=640 bf16 bs=16 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=186.06 ms (min 180.53, max 195.02) | per-img=11.63 ms | fps=86.0 | peak VRAM=1693 MiB
+
+--- [102/120] yolo26x imgsz=640 bf16 bs=32 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=400.00 ms (min 394.42, max 407.00) | per-img=12.50 ms | fps=80.0 | peak VRAM=2925 MiB
+
+--- [103/120] yolo26x imgsz=640 fp32 bs=1 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=19.20 ms (min 18.83, max 19.50) | per-img=19.20 ms | fps=52.1 | peak VRAM=727 MiB
+
+--- [104/120] yolo26x imgsz=640 fp32 bs=2 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=38.89 ms (min 37.56, max 40.61) | per-img=19.44 ms | fps=51.4 | peak VRAM=989 MiB
+
+--- [105/120] yolo26x imgsz=640 fp32 bs=4 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=79.60 ms (min 77.47, max 83.66) | per-img=19.90 ms | fps=50.3 | peak VRAM=1299 MiB
+
+--- [106/120] yolo26x imgsz=640 fp32 bs=8 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=175.77 ms (min 169.84, max 185.69) | per-img=21.97 ms | fps=45.5 | peak VRAM=1915 MiB
+
+--- [107/120] yolo26x imgsz=640 fp32 bs=16 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=358.98 ms (min 350.43, max 368.86) | per-img=22.44 ms | fps=44.6 | peak VRAM=3144 MiB
+
+--- [108/120] yolo26x imgsz=640 fp32 bs=32 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=756.75 ms (min 745.96, max 767.00) | per-img=23.65 ms | fps=42.3 | peak VRAM=5611 MiB
+
+--- [109/120] yolo26x imgsz=1024 bf16 bs=1 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=24.37 ms (min 24.11, max 24.76) | per-img=24.37 ms | fps=41.0 | peak VRAM=774 MiB
+
+--- [110/120] yolo26x imgsz=1024 bf16 bs=2 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=53.61 ms (min 52.65, max 56.23) | per-img=26.80 ms | fps=37.3 | peak VRAM=857 MiB
+
+--- [111/120] yolo26x imgsz=1024 bf16 bs=4 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=115.64 ms (min 111.73, max 122.26) | per-img=28.91 ms | fps=34.6 | peak VRAM=1251 MiB
+
+--- [112/120] yolo26x imgsz=1024 bf16 bs=8 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=248.52 ms (min 244.94, max 253.44) | per-img=31.07 ms | fps=32.2 | peak VRAM=2039 MiB
+
+--- [113/120] yolo26x imgsz=1024 bf16 bs=16 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=527.11 ms (min 523.32, max 530.74) | per-img=32.94 ms | fps=30.4 | peak VRAM=3613 MiB
+
+--- [114/120] yolo26x imgsz=1024 bf16 bs=32 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=1101.31 ms (min 1094.11, max 1111.48) | per-img=34.42 ms | fps=29.1 | peak VRAM=6764 MiB
+
+--- [115/120] yolo26x imgsz=1024 fp32 bs=1 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=48.57 ms (min 47.41, max 50.27) | per-img=48.57 ms | fps=20.6 | peak VRAM=968 MiB
+
+--- [116/120] yolo26x imgsz=1024 fp32 bs=2 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=107.68 ms (min 104.28, max 113.05) | per-img=53.84 ms | fps=18.6 | peak VRAM=1474 MiB
+
+--- [117/120] yolo26x imgsz=1024 fp32 bs=4 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=238.73 ms (min 230.97, max 248.04) | per-img=59.68 ms | fps=16.8 | peak VRAM=2260 MiB
+
+--- [118/120] yolo26x imgsz=1024 fp32 bs=8 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=497.18 ms (min 489.29, max 509.07) | per-img=62.15 ms | fps=16.1 | peak VRAM=3835 MiB
+
+--- [119/120] yolo26x imgsz=1024 fp32 bs=16 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=1009.63 ms (min 1004.73, max 1016.70) | per-img=63.10 ms | fps=15.8 | peak VRAM=6989 MiB
+
+--- [120/120] yolo26x imgsz=1024 fp32 bs=32 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | batch=2089.40 ms (min 2067.93, max 2118.78) | per-img=65.29 ms | fps=15.3 | peak VRAM=13291 MiB
+
+Total bench time: 511.9 s
+
+
+=== Summary ===
+size imgsz dtype  bs  batch ms per-img ms     fps VRAM MiB   status
+-------------------------------------------------------------------
+   n   640  bf16   1      7.62      7.621   131.2       88       ok
+   n   640  bf16   2      7.77      3.883   257.5       86       ok
+   n   640  bf16   4      7.86      1.965   508.9      110       ok
+   n   640  bf16   8      7.90      0.988  1012.5      169       ok
+   n   640  bf16  16     15.96      0.998  1002.4      284       ok
+   n   640  bf16  32     34.96      1.093   915.3      515       ok
+   n   640  fp32   1      7.29      7.292   137.1       84       ok
+   n   640  fp32   2      7.50      3.751   266.6      119       ok
+   n   640  fp32   4      7.66      1.915   522.3      178       ok
+   n   640  fp32   8     11.44      1.430   699.4      293       ok
+   n   640  fp32  16     27.12      1.695   590.0      524       ok
+   n   640  fp32  32     64.17      2.005   498.7      985       ok
+   n  1024  bf16   1      7.75      7.752   129.0      118       ok
+   n  1024  bf16   2      7.84      3.922   255.0      138       ok
+   n  1024  bf16   4      9.90      2.476   403.9      200       ok
+   n  1024  bf16   8     21.84      2.729   366.4      347       ok
+   n  1024  bf16  16     49.65      3.103   322.3      643       ok
+   n  1024  bf16  32    107.43      3.357   297.9     1234       ok
+   n  1024  fp32   1      7.33      7.329   136.4      131       ok
+   n  1024  fp32   2      7.48      3.738   267.5      210       ok
+   n  1024  fp32   4     16.68      4.171   239.8      356       ok
+   n  1024  fp32   8     40.20      5.025   199.0      652       ok
+   n  1024  fp32  16     87.81      5.488   182.2     1243       ok
+   n  1024  fp32  32    191.89      5.997   166.8     2425       ok
+   s   640  bf16   1      7.74      7.745   129.1      124       ok
+   s   640  bf16   2      7.93      3.966   252.2      158       ok
+   s   640  bf16   4      7.83      1.959   510.5      210       ok
+   s   640  bf16   8     16.20      2.025   493.9      308       ok
+   s   640  bf16  16     34.33      2.146   466.0      510       ok
+   s   640  bf16  32     77.01      2.407   415.5      914       ok
+   s   640  fp32   1      7.65      7.654   130.7      178       ok
+   s   640  fp32   2      7.66      3.828   261.2      247       ok
+   s   640  fp32   4     12.79      3.196   312.9      347       ok
+   s   640  fp32   8     28.37      3.546   282.0      548       ok
+   s   640  fp32  16     63.67      3.979   251.3      951       ok
+   s   640  fp32  32    141.15      4.411   226.7     1754       ok
+   s  1024  bf16   1      7.68      7.683   130.2      190       ok
+   s  1024  bf16   2     10.40      5.199   192.3      236       ok
+   s  1024  bf16   4     21.95      5.487   182.3      366       ok
+   s  1024  bf16   8     48.26      6.033   165.8      625       ok
+   s  1024  bf16  16    105.06      6.566   152.3     1139       ok
+   s  1024  bf16  32    223.32      6.979   143.3     2169       ok
+   s  1024  fp32   1      7.80      7.800   128.2      256       ok
+   s  1024  fp32   2     18.06      9.030   110.7      403       ok
+   s  1024  fp32   4     39.86      9.966   100.3      660       ok
+   s  1024  fp32   8     89.31     11.164    89.6     1175       ok
+   s  1024  fp32  16    191.09     11.943    83.7     2207       ok
+   s  1024  fp32  32    413.16     12.911    77.5     4268       ok
+   m   640  bf16   1      8.25      8.248   121.2      237       ok
+   m   640  bf16   2      8.46      4.232   236.3      285       ok
+   m   640  bf16   4     17.17      4.292   233.0      379       ok
+   m   640  bf16   8     35.99      4.499   222.3      560       ok
+   m   640  bf16  16     78.40      4.900   204.1      931       ok
+   m   640  bf16  32    172.28      5.384   185.7     1670       ok
+   m   640  fp32   1      8.29      8.293   120.6      322       ok
+   m   640  fp32   2     15.04      7.519   133.0      454       ok
+   m   640  fp32   4     31.15      7.787   128.4      642       ok
+   m   640  fp32   8     69.94      8.743   114.4     1010       ok
+   m   640  fp32  16    153.21      9.576   104.4     1754       ok
+   m   640  fp32  32    326.98     10.218    97.9     3234       ok
+   m  1024  bf16   1     10.32     10.318    96.9      351       ok
+   m  1024  bf16   2     23.20     11.602    86.2      428       ok
+   m  1024  bf16   4     49.39     12.347    81.0      663       ok
+   m  1024  bf16   8    107.45     13.432    74.4     1137       ok
+   m  1024  bf16  16    233.46     14.591    68.5     2085       ok
+   m  1024  bf16  32    489.36     15.292    65.4     3980       ok
+   m  1024  fp32   1     19.83     19.826    50.4      468       ok
+   m  1024  fp32   2     42.81     21.406    46.7      746       ok
+   m  1024  fp32   4     95.26     23.814    42.0     1220       ok
+   m  1024  fp32   8    205.84     25.730    38.9     2167       ok
+   m  1024  fp32  16    433.77     27.110    36.9     4060       ok
+   m  1024  fp32  32    898.00     28.063    35.6     7852       ok
+   l   640  bf16   1     11.85     11.850    84.4      310       ok
+   l   640  bf16   2     11.96      5.978   167.3      328       ok
+   l   640  bf16   4     22.02      5.505   181.7      433       ok
+   l   640  bf16   8     45.95      5.743   174.1      643       ok
+   l   640  bf16  16    100.10      6.256   159.8     1064       ok
+   l   640  bf16  32    222.41      6.950   143.9     1904       ok
+   l   640  fp32   1     11.70     11.697    85.5      377       ok
+   l   640  fp32   2     19.49      9.743   102.6      531       ok
+   l   640  fp32   4     39.39      9.847   101.6      742       ok
+   l   640  fp32   8     88.42     11.052    90.5     1162       ok
+   l   640  fp32  16    196.31     12.270    81.5     2001       ok
+   l   640  fp32  32    428.07     13.377    74.8     3682       ok
+   l  1024  bf16   1     13.47     13.472    74.2      406       ok
+   l  1024  bf16   2     29.79     14.895    67.1      492       ok
+   l  1024  bf16   4     63.09     15.772    63.4      763       ok
+   l  1024  bf16   8    138.90     17.362    57.6     1300       ok
+   l  1024  bf16  16    306.95     19.184    52.1     2374       ok
+   l  1024  bf16  32    659.19     20.600    48.5     4525       ok
+   l  1024  fp32   1     25.61     25.610    39.0      541       ok
+   l  1024  fp32   2     54.63     27.315    36.6      856       ok
+   l  1024  fp32   4    121.84     30.460    32.8     1396       ok
+   l  1024  fp32   8    268.95     33.619    29.7     2471       ok
+   l  1024  fp32  16    586.12     36.633    27.3     4621       ok
+   l  1024  fp32  32   1211.20     37.850    26.4     8924       ok
+   x   640  bf16   1     11.89     11.895    84.1      526       ok
+   x   640  bf16   2     20.03     10.014    99.9      617       ok
+   x   640  bf16   4     40.17     10.041    99.6      771       ok
+   x   640  bf16   8     85.01     10.627    94.1     1079       ok
+   x   640  bf16  16    186.06     11.629    86.0     1693       ok
+   x   640  bf16  32    400.00     12.500    80.0     2925       ok
+   x   640  fp32   1     19.20     19.205    52.1      727       ok
+   x   640  fp32   2     38.89     19.445    51.4      989       ok
+   x   640  fp32   4     79.60     19.900    50.3     1299       ok
+   x   640  fp32   8    175.77     21.971    45.5     1915       ok
+   x   640  fp32  16    358.98     22.436    44.6     3144       ok
+   x   640  fp32  32    756.75     23.648    42.3     5611       ok
+   x  1024  bf16   1     24.37     24.367    41.0      774       ok
+   x  1024  bf16   2     53.61     26.803    37.3      857       ok
+   x  1024  bf16   4    115.64     28.911    34.6     1251       ok
+   x  1024  bf16   8    248.52     31.066    32.2     2039       ok
+   x  1024  bf16  16    527.11     32.945    30.4     3613       ok
+   x  1024  bf16  32   1101.31     34.416    29.1     6764       ok
+   x  1024  fp32   1     48.57     48.569    20.6      968       ok
+   x  1024  fp32   2    107.68     53.841    18.6     1474       ok
+   x  1024  fp32   4    238.73     59.682    16.8     2260       ok
+   x  1024  fp32   8    497.18     62.147    16.1     3835       ok
+   x  1024  fp32  16   1009.63     63.102    15.8     6989       ok
+   x  1024  fp32  32   2089.40     65.294    15.3    13291       ok
+
+Results written to /home/ubuntu/L4/yolo26/results_batch.json

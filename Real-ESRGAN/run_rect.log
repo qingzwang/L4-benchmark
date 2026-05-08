@@ -1,0 +1,84 @@
+GPU:    NVIDIA L4
+torch:  2.11.0+cu128
+Model:  RealESRGAN_x4plus (x4, fp16)
+Tile pad: 10
+Warmup/iters: 1/3
+
+=== input=1K (1024x1024), tile=128x256 (WxH) ===
+  iter 1/3: total=3423.1 ms, tiles=32, per-tile mean=106.84 ms (min=92.22, max=109.48)
+  iter 2/3: total=3434.8 ms, tiles=32, per-tile mean=107.22 ms (min=94.14, max=110.62)
+  iter 3/3: total=3430.5 ms, tiles=32, per-tile mean=107.08 ms (min=93.37, max=110.36)
+
+=== input=1K (1024x1024), tile=256x128 (WxH) ===
+  iter 1/3: total=3457.7 ms, tiles=32, per-tile mean=107.90 ms (min=89.97, max=111.80)
+  iter 2/3: total=3464.0 ms, tiles=32, per-tile mean=108.10 ms (min=93.40, max=111.31)
+  iter 3/3: total=3463.8 ms, tiles=32, per-tile mean=108.09 ms (min=97.41, max=111.05)
+
+=== input=1K (1024x1024), tile=128x512 (WxH) ===
+  iter 1/3: total=3639.7 ms, tiles=16, per-tile mean=227.26 ms (min=209.69, max=235.94)
+  iter 2/3: total=3643.8 ms, tiles=16, per-tile mean=227.53 ms (min=207.97, max=235.05)
+  iter 3/3: total=3648.0 ms, tiles=16, per-tile mean=227.78 ms (min=207.90, max=234.32)
+
+=== input=1K (1024x1024), tile=512x128 (WxH) ===
+  iter 1/3: total=3664.1 ms, tiles=16, per-tile mean=228.80 ms (min=211.19, max=236.73)
+  iter 2/3: total=3682.0 ms, tiles=16, per-tile mean=229.93 ms (min=211.21, max=237.86)
+  iter 3/3: total=3690.5 ms, tiles=16, per-tile mean=230.46 ms (min=211.89, max=237.63)
+
+=== input=2K (2048x2048), tile=128x256 (WxH) ===
+  iter 1/3: total=14146.0 ms, tiles=128, per-tile mean=110.40 ms (min=92.56, max=115.98)
+  iter 2/3: total=14045.1 ms, tiles=128, per-tile mean=109.61 ms (min=91.37, max=113.92)
+  iter 3/3: total=14018.5 ms, tiles=128, per-tile mean=109.40 ms (min=91.53, max=114.95)
+
+=== input=2K (2048x2048), tile=256x128 (WxH) ===
+  iter 1/3: total=14181.8 ms, tiles=128, per-tile mean=110.68 ms (min=91.20, max=115.91)
+  iter 2/3: total=14124.5 ms, tiles=128, per-tile mean=110.23 ms (min=90.94, max=114.59)
+  iter 3/3: total=14075.2 ms, tiles=128, per-tile mean=109.84 ms (min=90.46, max=114.76)
+
+=== input=2K (2048x2048), tile=128x512 (WxH) ===
+  iter 1/3: total=15128.8 ms, tiles=64, per-tile mean=236.25 ms (min=198.94, max=245.59)
+  iter 2/3: total=15085.4 ms, tiles=64, per-tile mean=235.56 ms (min=198.11, max=242.92)
+  iter 3/3: total=15094.9 ms, tiles=64, per-tile mean=235.71 ms (min=196.86, max=243.73)
+
+=== input=2K (2048x2048), tile=512x128 (WxH) ===
+  iter 1/3: total=15002.7 ms, tiles=64, per-tile mean=234.27 ms (min=195.94, max=243.79)
+  iter 2/3: total=15062.1 ms, tiles=64, per-tile mean=235.20 ms (min=195.74, max=243.30)
+  iter 3/3: total=15063.6 ms, tiles=64, per-tile mean=235.22 ms (min=196.65, max=244.23)
+
+=== input=4K (4096x4096), tile=128x256 (WxH) ===
+  iter 1/3: total=57067.5 ms, tiles=512, per-tile mean=111.34 ms (min=91.61, max=115.61)
+  iter 2/3: total=57026.6 ms, tiles=512, per-tile mean=111.26 ms (min=90.53, max=114.86)
+  iter 3/3: total=57032.6 ms, tiles=512, per-tile mean=111.27 ms (min=90.29, max=114.82)
+
+=== input=4K (4096x4096), tile=256x128 (WxH) ===
+  iter 1/3: total=57102.0 ms, tiles=512, per-tile mean=111.41 ms (min=90.58, max=115.39)
+  iter 2/3: total=57126.5 ms, tiles=512, per-tile mean=111.45 ms (min=91.23, max=114.66)
+  iter 3/3: total=57145.6 ms, tiles=512, per-tile mean=111.49 ms (min=90.40, max=114.68)
+
+=== input=4K (4096x4096), tile=128x512 (WxH) ===
+  iter 1/3: total=60908.1 ms, tiles=256, per-tile mean=237.77 ms (min=198.03, max=243.43)
+  iter 2/3: total=60896.6 ms, tiles=256, per-tile mean=237.73 ms (min=200.18, max=243.90)
+  iter 3/3: total=60917.2 ms, tiles=256, per-tile mean=237.81 ms (min=199.32, max=243.96)
+
+=== input=4K (4096x4096), tile=512x128 (WxH) ===
+  iter 1/3: total=60892.6 ms, tiles=256, per-tile mean=237.71 ms (min=197.85, max=244.92)
+  iter 2/3: total=60916.6 ms, tiles=256, per-tile mean=237.80 ms (min=197.20, max=245.88)
+  iter 3/3: total=60910.4 ms, tiles=256, per-tile mean=237.77 ms (min=198.48, max=243.84)
+
+
+=== Summary (rectangular tiles) ===
+input   tile WxH  tiles  total ms   tile ms  tile min  tile p50  tile max
+-------------------------------------------------------------------------
+   1K    128x256     32    3429.5    107.05     92.22    107.71    110.62
+   1K    256x128     32    3461.8    108.03     89.97    108.96    111.80
+   1K    128x512     16    3643.8    227.52    207.90    232.30    235.94
+   1K    512x128     16    3678.9    229.73    211.19    234.95    237.86
+   2K    128x256    128   14069.9    109.80     91.37    109.96    115.98
+   2K    256x128    128   14127.2    110.25     90.46    110.64    115.91
+   2K    128x512     64   15103.1    235.84    196.86    238.84    245.59
+   2K    512x128     64   15042.8    234.89    195.74    237.74    244.23
+   4K    128x256    512   57042.2    111.29     90.29    111.59    115.61
+   4K    256x128    512   57124.7    111.45     90.40    111.70    115.39
+   4K    128x512    256   60907.3    237.77    198.03    239.69    243.96
+   4K    512x128    256   60906.5    237.76    197.20    239.70    245.88
+
+Results written to /home/ubuntu/L4/Real-ESRGAN/results_rect.json

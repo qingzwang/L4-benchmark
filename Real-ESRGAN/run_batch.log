@@ -1,0 +1,87 @@
+GPU:      NVIDIA L4
+torch:    2.11.0+cu128
+Model:    RealESRGAN_x4plus (x4, fp16)
+Tile pad: 10
+Input:    2048x2048
+Tiles:    [128, 256]
+Batches:  [1, 2, 4, 8, 16, 32]
+Warmup/iters: 1/3
+
+--- tile=128, bs=1 ---
+  iter 1/3: total=15446.7 ms, n_tiles=256, n_calls=256, batch call mean=60.18 ms
+  iter 2/3: total=15581.5 ms, n_tiles=256, n_calls=256, batch call mean=60.71 ms
+  iter 3/3: total=15686.3 ms, n_tiles=256, n_calls=256, batch call mean=61.12 ms
+
+--- tile=128, bs=2 ---
+  iter 1/3: total=14674.7 ms, n_tiles=256, n_calls=128, batch call mean=114.42 ms
+  iter 2/3: total=14750.1 ms, n_tiles=256, n_calls=128, batch call mean=115.01 ms
+  iter 3/3: total=14837.8 ms, n_tiles=256, n_calls=128, batch call mean=115.69 ms
+
+--- tile=128, bs=4 ---
+  iter 1/3: total=16885.8 ms, n_tiles=256, n_calls=64, batch call mean=263.49 ms
+  iter 2/3: total=17004.1 ms, n_tiles=256, n_calls=64, batch call mean=265.35 ms
+  iter 3/3: total=17071.1 ms, n_tiles=256, n_calls=64, batch call mean=266.40 ms
+
+--- tile=128, bs=8 ---
+  iter 1/3: total=19829.1 ms, n_tiles=256, n_calls=32, batch call mean=619.13 ms
+  iter 2/3: total=19776.9 ms, n_tiles=256, n_calls=32, batch call mean=617.47 ms
+  iter 3/3: total=19718.7 ms, n_tiles=256, n_calls=32, batch call mean=615.67 ms
+
+--- tile=128, bs=16 ---
+  iter 1/3: total=21131.0 ms, n_tiles=256, n_calls=16, batch call mean=1319.73 ms
+  iter 2/3: total=21192.6 ms, n_tiles=256, n_calls=16, batch call mean=1323.59 ms
+  iter 3/3: total=21189.8 ms, n_tiles=256, n_calls=16, batch call mean=1323.42 ms
+
+--- tile=128, bs=32 ---
+  iter 1/3: total=21963.9 ms, n_tiles=256, n_calls=8, batch call mean=2743.89 ms
+  iter 2/3: total=21958.0 ms, n_tiles=256, n_calls=8, batch call mean=2743.04 ms
+  iter 3/3: total=21971.1 ms, n_tiles=256, n_calls=8, batch call mean=2744.66 ms
+
+--- tile=256, bs=1 ---
+  iter 1/3: total=15022.4 ms, n_tiles=64, n_calls=64, batch call mean=234.49 ms
+  iter 2/3: total=15057.1 ms, n_tiles=64, n_calls=64, batch call mean=235.03 ms
+  iter 3/3: total=15056.2 ms, n_tiles=64, n_calls=64, batch call mean=235.02 ms
+
+--- tile=256, bs=2 ---
+  iter 1/3: total=16939.1 ms, n_tiles=64, n_calls=32, batch call mean=529.00 ms
+  iter 2/3: total=16924.2 ms, n_tiles=64, n_calls=32, batch call mean=528.53 ms
+  iter 3/3: total=16926.1 ms, n_tiles=64, n_calls=32, batch call mean=528.59 ms
+
+--- tile=256, bs=4 ---
+  iter 1/3: total=18252.0 ms, n_tiles=64, n_calls=16, batch call mean=1140.19 ms
+  iter 2/3: total=18233.8 ms, n_tiles=64, n_calls=16, batch call mean=1138.99 ms
+  iter 3/3: total=18243.5 ms, n_tiles=64, n_calls=16, batch call mean=1139.61 ms
+
+--- tile=256, bs=8 ---
+  iter 1/3: total=19041.8 ms, n_tiles=64, n_calls=8, batch call mean=2379.09 ms
+  iter 2/3: total=19031.7 ms, n_tiles=64, n_calls=8, batch call mean=2377.84 ms
+  iter 3/3: total=19038.1 ms, n_tiles=64, n_calls=8, batch call mean=2378.62 ms
+
+--- tile=256, bs=16 ---
+  iter 1/3: total=19371.0 ms, n_tiles=64, n_calls=4, batch call mean=4840.57 ms
+  iter 2/3: total=19364.9 ms, n_tiles=64, n_calls=4, batch call mean=4838.91 ms
+  iter 3/3: total=19343.5 ms, n_tiles=64, n_calls=4, batch call mean=4833.62 ms
+
+--- tile=256, bs=32 ---
+  iter 1/3: total=21210.2 ms, n_tiles=64, n_calls=2, batch call mean=10600.70 ms
+  iter 2/3: total=21379.9 ms, n_tiles=64, n_calls=2, batch call mean=10685.33 ms
+  iter 3/3: total=21600.1 ms, n_tiles=64, n_calls=2, batch call mean=10795.54 ms
+
+
+=== Summary (input=2K, RealESRGAN_x4plus fp16) ===
+tile  bs tiles calls  total ms  batch ms  per-tile ms  peak MiB
+---------------------------------------------------------------
+ 128   1   256   256   15571.5     60.67        60.67       628
+ 128   2   256   128   14754.2    115.04        57.52       816
+ 128   4   256    64   16987.0    265.08        66.27      1188
+ 128   8   256    32   19774.9    617.42        77.18      1934
+ 128  16   256    16   21171.1   1322.25        82.64      3428
+ 128  32   256     8   21964.4   2743.87        85.75      6414
+ 256   1    64    64   15045.2    234.85       234.85      1090
+ 256   2    64    32   16929.8    528.71       264.35      1740
+ 256   4    64    16   18243.1   1139.60       284.90      3038
+ 256   8    64     8   19037.2   2378.52       297.31      5633
+ 256  16    64     4   19359.8   4837.70       302.36     10827
+ 256  32    64     2   21396.7  10693.86       334.18     19500
+
+Results written to /home/ubuntu/L4/Real-ESRGAN/results_batch.json

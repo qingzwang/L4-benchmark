@@ -1,0 +1,114 @@
+GPU:      NVIDIA L4
+VRAM:     22.0 GiB
+torch:    2.11.0+cu128
+sizes:    ['n', 's', 'm', 'l', 'x']
+imgsz:    [640, 1024]
+dtypes:   ['fp16', 'fp32']
+warmup/iters: 10/50
+
+--- yolo26n  imgsz=640  fp16 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | latency=8.13 ± 0.14 ms (min 7.97, p50 8.08, max 8.58) | throughput=123.0 fps | peak VRAM=87 MiB
+
+--- yolo26n  imgsz=640  fp32 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | latency=7.69 ± 0.15 ms (min 7.50, p50 7.65, max 8.22) | throughput=130.1 fps | peak VRAM=81 MiB
+
+--- yolo26n  imgsz=1024  fp16 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | latency=7.95 ± 0.12 ms (min 7.83, p50 7.89, max 8.31) | throughput=125.9 fps | peak VRAM=109 MiB
+
+--- yolo26n  imgsz=1024  fp32 ---
+YOLO26n summary (fused): 122 layers, 2,408,932 parameters, 0 gradients, 5.4 GFLOPs
+  params=2.41M | latency=7.46 ± 0.08 ms (min 7.28, p50 7.48, max 7.67) | throughput=134.0 fps | peak VRAM=126 MiB
+
+--- yolo26s  imgsz=640  fp16 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | latency=7.96 ± 0.06 ms (min 7.89, p50 7.95, max 8.20) | throughput=125.6 fps | peak VRAM=115 MiB
+
+--- yolo26s  imgsz=640  fp32 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | latency=7.71 ± 0.12 ms (min 7.56, p50 7.71, max 8.04) | throughput=129.7 fps | peak VRAM=156 MiB
+
+--- yolo26s  imgsz=1024  fp16 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | latency=7.86 ± 0.10 ms (min 7.75, p50 7.82, max 8.20) | throughput=127.3 fps | peak VRAM=155 MiB
+
+--- yolo26s  imgsz=1024  fp32 ---
+YOLO26s summary (fused): 122 layers, 9,496,140 parameters, 0 gradients, 20.7 GFLOPs
+  params=9.50M | latency=7.83 ± 0.07 ms (min 7.70, p50 7.84, max 7.97) | throughput=127.7 fps | peak VRAM=237 MiB
+
+--- yolo26m  imgsz=640  fp16 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | latency=8.43 ± 0.11 ms (min 8.25, p50 8.42, max 8.85) | throughput=118.6 fps | peak VRAM=198 MiB
+
+--- yolo26m  imgsz=640  fp32 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | latency=8.23 ± 0.13 ms (min 8.08, p50 8.20, max 8.78) | throughput=121.4 fps | peak VRAM=284 MiB
+
+--- yolo26m  imgsz=1024  fp16 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | latency=9.79 ± 0.10 ms (min 9.59, p50 9.79, max 10.03) | throughput=102.2 fps | peak VRAM=272 MiB
+
+--- yolo26m  imgsz=1024  fp32 ---
+YOLO26m summary (fused): 132 layers, 20,411,132 parameters, 0 gradients, 68.2 GFLOPs
+  params=20.41M | latency=19.36 ± 0.30 ms (min 19.01, p50 19.27, max 20.16) | throughput=51.6 fps | peak VRAM=428 MiB
+
+--- yolo26l  imgsz=640  fp16 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | latency=12.68 ± 0.75 ms (min 12.30, p50 12.46, max 17.30) | throughput=78.9 fps | peak VRAM=230 MiB
+
+--- yolo26l  imgsz=640  fp32 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | latency=12.28 ± 0.23 ms (min 12.05, p50 12.19, max 13.03) | throughput=81.5 fps | peak VRAM=334 MiB
+
+--- yolo26l  imgsz=1024  fp16 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | latency=12.49 ± 0.21 ms (min 12.27, p50 12.43, max 13.26) | throughput=80.1 fps | peak VRAM=312 MiB
+
+--- yolo26l  imgsz=1024  fp32 ---
+YOLO26l summary (fused): 190 layers, 24,807,420 parameters, 0 gradients, 86.4 GFLOPs
+  params=24.81M | latency=24.33 ± 0.37 ms (min 23.59, p50 24.27, max 25.19) | throughput=41.1 fps | peak VRAM=495 MiB
+
+--- yolo26x  imgsz=640  fp16 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | latency=11.96 ± 0.14 ms (min 11.82, p50 11.92, max 12.43) | throughput=83.6 fps | peak VRAM=436 MiB
+
+--- yolo26x  imgsz=640  fp32 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | latency=18.12 ± 0.29 ms (min 17.66, p50 18.03, max 18.68) | throughput=55.2 fps | peak VRAM=627 MiB
+
+--- yolo26x  imgsz=1024  fp16 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | latency=22.79 ± 0.47 ms (min 22.18, p50 22.71, max 23.86) | throughput=43.9 fps | peak VRAM=556 MiB
+
+--- yolo26x  imgsz=1024  fp32 ---
+YOLO26x summary (fused): 190 layers, 55,725,948 parameters, 0 gradients, 193.9 GFLOPs
+  params=55.73M | latency=45.35 ± 0.74 ms (min 44.32, p50 45.15, max 46.70) | throughput=22.0 fps | peak VRAM=865 MiB
+
+
+=== Summary ===
+size  imgsz dtype  params(M)   mean ms   min ms   p50 ms   max ms     fps  VRAM MiB
+-----------------------------------------------------------------------------------
+   n    640  fp16       2.41      8.13     7.97     8.08     8.58   123.0        87
+   n    640  fp32       2.41      7.69     7.50     7.65     8.22   130.1        81
+   n   1024  fp16       2.41      7.95     7.83     7.89     8.31   125.9       109
+   n   1024  fp32       2.41      7.46     7.28     7.48     7.67   134.0       126
+   s    640  fp16       9.50      7.96     7.89     7.95     8.20   125.6       115
+   s    640  fp32       9.50      7.71     7.56     7.71     8.04   129.7       156
+   s   1024  fp16       9.50      7.86     7.75     7.82     8.20   127.3       155
+   s   1024  fp32       9.50      7.83     7.70     7.84     7.97   127.7       237
+   m    640  fp16      20.41      8.43     8.25     8.42     8.85   118.6       198
+   m    640  fp32      20.41      8.23     8.08     8.20     8.78   121.4       284
+   m   1024  fp16      20.41      9.79     9.59     9.79    10.03   102.2       272
+   m   1024  fp32      20.41     19.36    19.01    19.27    20.16    51.6       428
+   l    640  fp16      24.81     12.68    12.30    12.46    17.30    78.9       230
+   l    640  fp32      24.81     12.28    12.05    12.19    13.03    81.5       334
+   l   1024  fp16      24.81     12.49    12.27    12.43    13.26    80.1       312
+   l   1024  fp32      24.81     24.33    23.59    24.27    25.19    41.1       495
+   x    640  fp16      55.73     11.96    11.82    11.92    12.43    83.6       436
+   x    640  fp32      55.73     18.12    17.66    18.03    18.68    55.2       627
+   x   1024  fp16      55.73     22.79    22.18    22.71    23.86    43.9       556
+   x   1024  fp32      55.73     45.35    44.32    45.15    46.70    22.0       865
+
+Results written to /home/ubuntu/L4/yolo26/results.json

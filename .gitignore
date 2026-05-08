@@ -1,0 +1,48 @@
+# Python envs
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+
+# Model weights (downloaded on demand, not tracked)
+weights/
+*.pt
+*.pth
+*.safetensors
+*.onnx
+
+# Third-party repo checkouts (cloned locally, not committed)
+ultralytics/
+Real-ESRGAN/.git/
+Real-ESRGAN/.github/
+Real-ESRGAN/.vscode/
+Real-ESRGAN/.pre-commit-config.yaml
+Real-ESRGAN/.gitignore
+Real-ESRGAN/LICENSE
+Real-ESRGAN/MANIFEST.in
+Real-ESRGAN/README.md
+Real-ESRGAN/README_CN.md
+Real-ESRGAN/CODE_OF_CONDUCT.md
+Real-ESRGAN/VERSION
+Real-ESRGAN/assets/
+Real-ESRGAN/cog.yaml
+Real-ESRGAN/cog_predict.py
+Real-ESRGAN/docs/
+Real-ESRGAN/experiments/
+Real-ESRGAN/inference_realesrgan.py
+Real-ESRGAN/inference_realesrgan_video.py
+Real-ESRGAN/inputs/
+Real-ESRGAN/options/
+Real-ESRGAN/realesrgan/
+Real-ESRGAN/realesrgan.egg-info/
+Real-ESRGAN/requirements.txt
+Real-ESRGAN/scripts/
+Real-ESRGAN/setup.cfg
+Real-ESRGAN/setup.py
+Real-ESRGAN/tests/
+
+# Scratch / misc
+*.swp
+.DS_Store
